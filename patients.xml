@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clinic name="Riverside">
+  <patient id="P-101" status="critical">
+    <name>Amina Noor</name>
+    <ward>Emergency</ward>
+    <condition>Sepsis &amp; dehydration</condition>
+    <contact>
+      <phone>555-0142</phone>
+      <preferredLanguage>Thai</preferredLanguage>
+    </contact>
+    <allergies>
+      <allergy>penicillin</allergy>
+      <allergy>latex</allergy>
+    </allergies>
+    <observation code="HR" unit="bpm">118</observation>
+    <observation code="TEMP" unit="°C">39.1</observation>
+  </patient>
+  <patient id="P-102" status="stable">
+    <name>Melaine Harrison</name>
+    <ward>Cardiology</ward>
+    <condition>Post-operative monitoring</condition>
+    <contact>
+      <phone>555-0188</phone>
+      <preferredLanguage>English</preferredLanguage>
+    </contact>
+    <allergies/>
+    <observation code="BP" unit="mmHg">118</observation>
+  </patient>
+</clinic>
