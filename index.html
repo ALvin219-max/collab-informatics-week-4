@@ -1,1 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riverside Clinic Status Board (JSON)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="eyebrow">ITX 4112 &bull; Week 4 &bull; JSON</p>
+    <h1>Riverside Clinic Status Board</h1>
+    <p class="subtitle">Patient cards are built from <code>patients.json</code>. Fictional records only.</p>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Filter patients">
+      <label for="status-filter">Show</label>
+      <select id="status-filter">
+        <option value="all">All patients</option>
+        <option value="critical">Critical</option>
+        <option value="stable">Stable</option>
+      </select>
+      <p id="patient-count" class="count" aria-live="polite"></p>
+    </section>
+
+    <p id="error-message" class="error" role="alert" hidden></p>
+
+    <section id="patient-list" class="patient-list" aria-label="Patients"></section>
+
+    <section class="message-panel" aria-labelledby="message-heading">
+      <h2 id="message-heading">JSON message preview</h2>
+      <p class="hint">Click <strong>View JSON message</strong> on a card to see the record as JSON text.</p>
+      <pre id="message-output" class="message-output">No message selected.</pre>
+      <p id="roundtrip-result" class="roundtrip"></p>
+    </section>
+
+    <section class="compare-panel" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">XML vs JSON size</h2>
+      <p class="hint">Character counts of the two data files in this repository.</p>
+      <ul id="size-list" class="size-list"></ul>
+    </section>
+  </main>
+
+  <!-- A reusable card layout. app.js copies this template for every patient. -->
+  <template id="patient-card-template">
+    <article class="patient-card">
+      <div class="card-top">
+        <h3 class="patient-name"></h3>
+        <span class="status-badge"></span>
+      </div>
+      <p class="patient-meta"></p>
+      <p class="patient-condition"></p>
+      <p class="patient-language"></p>
+      <p class="patient-allergies"></p>
+      <ul class="observation-list"></ul>
+      <button type="button" class="view-json">View JSON message</button>
+    </article>
+  </template>
+
+  <script src="message.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
 
