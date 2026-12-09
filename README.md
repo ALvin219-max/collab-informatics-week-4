@@ -2,7 +2,7 @@
 
 Teams of 2 or 3 share **one** repository. You will rebuild last week's XML patient registry with JSON: Partner A writes the data, Partner B loads it in the browser, and everyone compares JSON with XML. Use fictional records only.
 
-Time: about 35 minutes. Follow the full instruction sheet from class; this page is the quick reference.
+Follow the full instruction sheet from class; this page is the quick reference.
 
 ## Roles and files
 
