@@ -1,0 +1,22 @@
+{
+  "clinic": {
+    "name": "Riverside",
+    "patients": [
+      {
+        "id": "P-101",
+        "status": "critical",
+        "name": "Amina Noor",
+        "ward": "Emergency",
+        "condition": "Sepsis & dehydration",
+        "contact": {
+          "phone": "555-0142",
+          "preferredLanguage": "Thai"
+        },
+        "observations": [
+          { "code": "HR", "value": 118, "unit": "bpm" },
+          { "code": "TEMP", "value": 39.1, "unit": "°C" }
+        ]
+      }
+    ]
+  }
+}
