@@ -16,7 +16,7 @@ async function loadPatients() {
     // TODO 3 — Fetch the JSON file and check the HTTP result.
     //   a) Request "patients.json" with fetch() and await the response.
     //   b) If response.ok is false, throw new Error("Request failed: " + response.status)
-    const response =fetch("patients.json"); // replace null with your fetch() call
+    const response = await fetch("patients.json"); // replace null with your fetch() call
     if (!response.ok) {
       throw new Error("Request failed: " + response.status);
     }
@@ -60,10 +60,10 @@ function createPatientCard(patient) {
 
   // TODO 6 — Display the patient name safely.
   //   Put patient.name into the heading with textContent (never innerHTML).
-  nameHeading.textContent = patient.name;
+  
   const nameHeading = card.querySelector(".patient-name");
-  nameHeading.textContent = "TODO: patient name";
-
+  nameHeading.textContent = patient.name;
+  
   card.querySelector(".status-badge").textContent = patient.status;
   card.querySelector(".patient-meta").textContent = patient.id + " • " + patient.ward;
   card.querySelector(".patient-condition").textContent = "Condition: " + patient.condition;
